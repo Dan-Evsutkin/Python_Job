@@ -10,3 +10,4 @@ catalog = [
 
 for phone in catalog:
     print(phone.brand, phone.model, phone.number)
+    
