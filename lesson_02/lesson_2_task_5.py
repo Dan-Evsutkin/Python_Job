@@ -1,5 +1,5 @@
 def month_to_seson(x):
-    if (x==1):
+    if (x == 1):
         print('Зима')
     elif (x == 2):
         print('Весна')
@@ -9,5 +9,6 @@ def month_to_seson(x):
         print('Осень')
     else:
         print('Такого времени года не сужествует!')
+
 
 month_to_seson(3)

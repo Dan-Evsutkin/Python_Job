@@ -1,5 +1,6 @@
 from smartphone import Smartphone
 
+
 catalog = [
     Smartphone("Apple", "iPhone 13", "+79999999999"),
     Smartphone("Samsung", "Galaxy S21", "+79999999999"),
@@ -10,4 +11,3 @@ catalog = [
 
 for phone in catalog:
     print(phone.brand, phone.model, phone.number)
-    
