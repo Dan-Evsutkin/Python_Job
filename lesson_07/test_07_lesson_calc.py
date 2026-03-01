@@ -1,7 +1,7 @@
 from selenium import webdriver
 from pages.CalculatorPage import CalculatorPage
 
-def test_calculator_test():
+def test_calculator():
     browser = webdriver.Chrome()
     calc_page = CalculatorPage(browser)
     calc_page.delay_wait(45)
