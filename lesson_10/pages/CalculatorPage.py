@@ -11,11 +11,11 @@ class CalculatorPage:
     Класс Page Object для страницы калькулятора с задержкой.
     Содержит методы для взаимодействия с элементами калькулятора.
     """
-    
+
     def __init__(self, browser):
         """
         Инициализация страницы калькулятора.
-        
+
         Args:
             browser: Экземпляр веб-драйвера (Selenium WebDriver)
         """
@@ -28,10 +28,10 @@ class CalculatorPage:
     def delay_wait(self, time: int) -> None:
         """
         Устанавливает задержку перед выполнением операций.
-        
+
         Args:
             time: Время задержки в секундах (тип: int)
-            
+
         Returns:
             None
         """
@@ -44,11 +44,11 @@ class CalculatorPage:
     def set_butt(self, *butts: str) -> None:
         """
         Выполняет нажатие на последовательность кнопок калькулятора.
-        
+
         Args:
             *butts: Произвольное количество строковых аргументов с названиями кнопок
                     (например, '7', '+', '8', '=')
-                    
+
         Returns:
             None
         """
@@ -60,10 +60,10 @@ class CalculatorPage:
     def get_result(self, wait_result: int) -> str:
         """
         Получает результат вычисления после ожидания.
-        
+
         Args:
             wait_result: Время ожидания результата в секундах (тип: int)
-            
+
         Returns:
             str: Текстовое значение результата вычисления
         """
